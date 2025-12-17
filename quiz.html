@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الاختبار</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2 id="question"></h2>
+
+  <p id="definition" class="definition"></p>
+
+  <img id="image" src="" alt="صورة">
+
+  <div id="options"></div>
+
+  <p class="timer">⏱ <span id="timer">60</span> ثانية</p>
+
+  <button id="nextBtn" onclick="nextQuestion()" disabled>التالي</button>
+</div>
+
+<audio id="clap" src="sounds/clap.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
